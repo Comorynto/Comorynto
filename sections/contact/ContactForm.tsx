@@ -160,9 +160,25 @@ export default function ContactForm() {
             animate={{ opacity: 1 }}
             className="text-center text-red-400"
           >
-            Something went wrong. Please try again.
+            Something went wrong. Please try again or email us directly below.
           </motion.p>
         )}
+
+        <div className="border-t border-white/10 pt-6">
+          <p className="text-center text-sm leading-7 text-gray-400">
+            <span className="font-medium text-white">
+              Having trouble submitting the form?
+            </span>
+            <br />
+            Email us directly at{" "}
+            <a
+              href="mailto:comorynto@gmail.com"
+              className="font-semibold text-cyan-400 transition hover:text-cyan-300"
+            >
+              comorynto@gmail.com
+            </a>
+          </p>
+        </div>
 
       </div>
     </motion.form>
