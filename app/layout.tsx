@@ -44,6 +44,10 @@ export const metadata: Metadata = {
     canonical: "https://comorynto.vercel.app",
   },
 
+  verification: {
+    google: "KQJ3ZElhyLExKw05d3Q-i01VA6RPNMAFTb-A7N_jNX0",
+  },
+
   openGraph: {
     title: "Comorynto | Premium Web Development & AI Solutions",
     description:
